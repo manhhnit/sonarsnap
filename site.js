@@ -7,7 +7,10 @@ fetch('https://api.github.com/repos/manhhnit/sonarsnap/releases/latest')
       if (file && file.browser_download_url.startsWith('https://github.com/manhhnit/sonarsnap/')) link.href = file.browser_download_url;
     }
     const setup = release.assets.find(a => a.name.endsWith('-setup.exe'));
-    if (setup) document.getElementById('version').textContent = `${release.tag_name.replace('v', '')}, ${Math.round(setup.size / 1e6)} MB. `;
+    const version = document.getElementById('version');
+    version.textContent = version.dataset.text.replace('#', release.tag_name.replace('v', ''));
+    if (release.html_url.startsWith('https://github.com/manhhnit/sonarsnap/')) version.href = release.html_url;
+    if (setup) document.getElementById('size').textContent = ` (${Math.round(setup.size / 1e6)} MB)`;
   })
   .catch(() => {});
 
