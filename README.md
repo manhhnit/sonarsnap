@@ -1,4 +1,4 @@
-<p align="center"><img src="SonarSnap.svg" width="128" alt="SonarSnap"></p>
+<p align="center"><img src="SonarSnap.png" width="128" alt="SonarSnap"></p>
 <h1 align="center">SonarSnap</h1>
 <p align="center">Chụp màn hình, vẽ chú thích, ghim ảnh và lấy chữ trong ảnh cho Windows.<br>
 <a href="#english">English</a></p>
