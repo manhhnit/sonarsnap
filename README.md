@@ -3,6 +3,8 @@
 <p align="center">Take screenshots on Windows, mark them up, pin them to the screen and copy text out of them.</p>
 <p align="center"><a href="https://sonarsnap.com"><b>sonarsnap.com</b></a></p>
 
+<p align="center"><img src="capture-en.png" width="820" alt="A capture in SonarSnap, with sample data"></p>
+
 ## Download
 
 Go to the [**latest release**](https://github.com/manhhnit/sonarsnap/releases/latest) and pick one file:
@@ -49,4 +51,4 @@ Your images stay on your computer. The image history is off until you turn it on
 
 ## Problems and ideas
 
-Write in [Issues](https://github.com/manhhnit/sonarsnap/issues). Please mention your app and Windows versions, and hide private details in any screenshots.
+Write in [Issues](https://github.com/manhhnit/sonarsnap/issues). Please mention your app and Windows versions, and hide private details in any screenshots. No GitHub account? Write to support@sonarsnap.com.

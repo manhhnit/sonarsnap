@@ -51,15 +51,29 @@ nav a{min-height:44px;display:inline-flex;align-items:center}
 .get a:not(.button){padding-block:10px}
 .button{display:inline-block;background:var(--cyan);color:#10203a;font-weight:700;font-size:18px;text-decoration:none;padding:14px 28px;border-radius:12px}
 .button:hover{background:#7deef4}
-.small{font-size:15px;color:#ece8ff;margin:16px 0 0}
+.promises{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:center;list-style:none;margin:22px 0 0;padding:0;font-weight:600}
+.promises li::before{content:"";display:inline-block;width:13px;height:7px;margin:0 9px 4px 0;border:solid var(--cyan);border-width:0 0 2.5px 2.5px;transform:rotate(-45deg)}
+.small{text-wrap:balance;font-size:15px;color:#ece8ff;margin:16px 0 0}
 figure{margin:clamp(30px,4.5vw,56px) auto 0;max-width:1080px}
 figure img{border-radius:12px;box-shadow:0 24px 60px -18px #1a0a55b0}
-figcaption{color:var(--soft);font-size:14px;text-align:center;padding-top:14px}
+figcaption{color:var(--soft);font-size:14px;text-align:center;text-wrap:balance;padding-top:14px}
 section{padding-block:clamp(48px,7vw,92px)}
 dl,dd{margin:0}
 dt{font-weight:700}
 .features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 44px;margin-top:40px}
 .features dt{font-size:22px;color:var(--violet);margin-bottom:4px}
+
+/* The guide recorder, with real pictures of the app. */
+.spot{text-align:center}
+.spot>p{font-size:18px;color:var(--soft);max-width:38em;margin:16px auto 0;text-wrap:balance}
+.spot figure{margin-top:40px;max-width:none}
+.spot figure img{border-radius:0;box-shadow:none}
+.shots{position:relative;padding:clamp(20px,4vw,48px);padding-bottom:clamp(60px,11.5vw,146px);border-radius:20px;background:linear-gradient(135deg,#2fc3d6,#5b35d6)}
+.app{width:84%;border-radius:10px;overflow:hidden;background:#f7f6fb;box-shadow:0 20px 50px -14px #1a0a55b0}
+.bar{display:flex;align-items:center;gap:8px;padding:9px 14px;font-size:13px;text-align:left}
+.bar span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar svg{flex:none;margin-left:auto;fill:none;stroke:currentColor}
+.spot figure .paper{position:absolute;right:clamp(20px,4vw,48px);bottom:clamp(20px,2.4vw,28px);width:26%;border-radius:4px;box-shadow:0 18px 44px -10px #1a0a55d0}
 
 /* One feature after the other, each with a drawing that plays once. */
 h3{font-size:clamp(23px,2.5vw,31px);line-height:1.2;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
@@ -114,5 +128,6 @@ footer{background:var(--deep);color:#fff;padding-block:44px;display:flex;flex-wr
 footer p{display:flex;flex-wrap:wrap;gap:6px 26px;margin:0}
 footer p a{padding-block:10px}
 @media(max-width:860px){.stories article{margin-top:72px}.stories article,.stories article:nth-of-type(even){grid-template-columns:minmax(0,1fr)}.stories article:nth-of-type(even)>div{order:0}.features{grid-template-columns:repeat(2,minmax(0,1fr))}.keys,.split{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.app{width:auto}.app>img{aspect-ratio:1;object-fit:cover;object-position:100% 0}.spot figure .paper{position:static;width:78%;margin:-56px auto 0;position:relative;right:auto;bottom:auto}.shots{padding-bottom:24px}}
 @media(max-width:520px){.features{grid-template-columns:minmax(0,1fr);gap:24px}.keys div{grid-template-columns:minmax(0,1fr);gap:6px}}
 @media(prefers-reduced-motion:reduce){.wave,.sweep{animation:none;opacity:0}.dish b{animation:none;opacity:.35}}
