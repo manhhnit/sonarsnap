@@ -8,6 +8,7 @@ fetch('https://api.github.com/repos/manhhnit/sonarsnap/releases/latest')
     }
     const setup = release.assets.find(a => a.name.endsWith('-setup.exe'));
     const version = document.getElementById('version');
+    if (!version) return; // only the main page shows it
     version.textContent = version.dataset.text.replace('#', release.tag_name.replace('v', ''));
     if (release.html_url.startsWith('https://github.com/manhhnit/sonarsnap/')) version.href = release.html_url;
     if (setup) document.getElementById('size').textContent = ` (${Math.round(setup.size / 1e6)} MB)`;
@@ -25,33 +26,37 @@ document.addEventListener('keydown', e => {
 
 // The sonar rests while it is out of sight.
 const sonar = document.querySelector('.sonar');
-new IntersectionObserver(([seen]) => sonar.classList.toggle('still', !seen.isIntersecting)).observe(sonar);
+if (sonar) new IntersectionObserver(([seen]) => sonar.classList.toggle('still', !seen.isIntersecting)).observe(sonar);
 
-// Each drawing plays once, when most of it is in sight. Without this, or with animations turned off, it shows its final state.
+// A drawing runs while it is in sight and rests while it is not. Back in sight, it goes on where it was, or starts again if it had ended.
+// Without this, or with animations turned off, it shows its final state.
 if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
   const scenes = new IntersectionObserver(entries => {
-    for (const { isIntersecting, target } of entries) {
-      if (!isIntersecting) continue;
-      scenes.unobserve(target);
-      play(target);
+    for (const { intersectionRatio: seen, target: scene } of entries) {
+      if (seen >= 0.5) scene.classList.remove('wait');
+      else if (seen < 0.2) {
+        if (seen === 0 && scene.classList.contains('done')) rewind(scene); // out of sight, so that nobody sees it jump
+        scene.classList.add('wait');
+      }
     }
-  }, { threshold: 0.6 });
+  }, { threshold: [0, 0.2, 0.5] });
   for (const scene of document.querySelectorAll('.scene')) {
-    scene.classList.add('play', 'wait'); // stands at the start
+    rewind(scene);
     const replay = scene.querySelector('button');
     replay.hidden = false;
     replay.addEventListener('click', () => {
-      scene.classList.remove('play', 'done');
-      scene.getBoundingClientRect(); // so that the animations start again
-      scene.classList.add('play');
-      play(scene);
+      rewind(scene);
+      scene.classList.remove('wait');
     });
     scenes.observe(scene);
   }
 }
 
-function play(scene) {
-  scene.classList.remove('wait');
-  Promise.allSettled(scene.getAnimations({ subtree: true }).filter(a => a instanceof CSSAnimation).map(a => a.finished))
-    .then(() => scene.classList.add('done'));
+/** Puts a drawing at its start, where it waits. */
+function rewind(scene) {
+  scene.classList.remove('play', 'done');
+  scene.getBoundingClientRect(); // so that the animations start again
+  scene.classList.add('play', 'wait');
+  Promise.all(scene.getAnimations({ subtree: true }).filter(a => a instanceof CSSAnimation).map(a => a.finished))
+    .then(() => scene.classList.add('done'), () => {}); // fails when it is rewound before its end
 }

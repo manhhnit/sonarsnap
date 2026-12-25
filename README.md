@@ -39,7 +39,7 @@ If `PrtSc` opens Snipping Tool: Windows 11 keeps this key for itself by default.
 - **Record a step-by-step guide**: do a task once, and each click becomes a step with a picture and a text. Export it to Word or PDF.
 - **Magnifier**: hold `Space` to zoom in and see colour codes.
 - **Pin** images above other windows.
-- **Copy text** out of images. Recognition runs on your computer.
+- **Copy text** out of images. Recognition runs on your computer and reads English and Vietnamese for now.
 - **Image history**, if you turn it on: get back captures of the last days.
 - Available in English, Vietnamese and Chinese.
 
