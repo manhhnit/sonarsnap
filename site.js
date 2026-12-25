@@ -10,3 +10,12 @@ fetch('https://api.github.com/repos/manhhnit/sonarsnap/releases/latest')
     if (setup) document.getElementById('version').textContent = `${release.tag_name.replace('v', '')}, ${Math.round(setup.size / 1e6)} MB. `;
   })
   .catch(() => {});
+
+// The language menu closes like any other menu.
+const menu = document.querySelector('.language');
+document.addEventListener('click', e => { if (!menu.contains(e.target)) menu.open = false; });
+document.addEventListener('keydown', e => {
+  if (e.key !== 'Escape' || !menu.open) return;
+  menu.open = false;
+  menu.querySelector('summary').focus();
+});

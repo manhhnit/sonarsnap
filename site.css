@@ -13,6 +13,16 @@ header{background:linear-gradient(var(--violet) 0 calc(100% - 15vw),#fff 0);colo
 nav{display:flex;justify-content:space-between;align-items:center;padding-block:20px}
 nav a{min-height:44px;display:inline-flex;align-items:center}
 .brand{gap:10px;font-weight:700;font-size:20px;text-decoration:none}
+.language{position:relative;border:0}
+.language summary{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 12px;font-weight:600;border:1px solid #ffffff80;border-radius:10px;list-style:none}
+.language summary::-webkit-details-marker{display:none}
+.language summary:hover{background:#ffffff1f}
+.language svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.language[open] .arrow{transform:rotate(180deg)}
+.language div{position:absolute;right:0;top:calc(100% + 6px);z-index:1;min-width:100%;width:max-content;padding:6px;background:#fff;color:var(--ink);border-radius:10px;box-shadow:0 12px 32px -8px #1a0a5599}
+.language div a{display:flex;padding:0 14px;border-radius:6px;text-decoration:none}
+.language div a:hover{background:var(--tint)}
+.language [aria-current]{font-weight:700;color:var(--violet)}
 .intro{text-align:center;max-width:800px;margin:clamp(28px,5vw,60px) auto 0}
 .lead{font-size:clamp(18px,1.9vw,21px);margin:20px auto 28px;max-width:38em;text-wrap:balance}
 .get{display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center;justify-content:center;margin:0}
@@ -37,7 +47,7 @@ kbd{font:600 15px/1 "Segoe UI",system-ui,sans-serif;display:inline-block;backgro
 .split li{padding-block:14px;border-bottom:1px solid var(--rule)}
 .split li:first-child{padding-top:4px;font-size:22px;font-weight:700;color:var(--violet)}
 .line{padding-top:0}
-details{border-bottom:1px solid var(--rule)}
+.split details{border-bottom:1px solid var(--rule)}
 summary{cursor:pointer;font-weight:700;padding-block:15px}
 details p{margin:0 0 18px;color:var(--soft);max-width:62ch}
 footer{background:var(--deep);color:#fff;padding-block:44px;display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}
