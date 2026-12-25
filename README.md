@@ -1,60 +1,47 @@
 <p align="center"><img src="SonarSnap.png" width="128" alt="SonarSnap"></p>
 <h1 align="center">SonarSnap</h1>
-<p align="center">Chụp màn hình, vẽ chú thích, ghim ảnh và lấy chữ trong ảnh cho Windows.<br>
-<a href="#english">English</a></p>
+<p align="center">Take screenshots on Windows, mark them up, pin them to the screen and copy text out of them.</p>
 
-## Tải về
+## Download
 
-Vào [**bản mới nhất**](https://github.com/manhhnit/sonarsnap/releases/latest) và chọn một file:
+Go to the [**latest release**](https://github.com/manhhnit/sonarsnap/releases/latest) and pick one file:
 
-| File | Dành cho |
+| File | For |
 |---|---|
-| `SonarSnap-…-setup.exe` | Hầu hết mọi người. Cài cho riêng bạn, không cần quyền quản trị, cập nhật ngay trong app. |
-| `SonarSnap-…-portable.zip` | Không muốn cài. Giải nén rồi chạy `SonarSnap.exe`; cài đặt nằm trong thư mục `Data` bên cạnh. |
+| `SonarSnap-…-setup.exe` | Most people. Installs for your account only, needs no admin rights and can update itself. |
+| `SonarSnap-…-portable.zip` | Running without installing. Unzip it and start `SonarSnap.exe`; settings are kept in the `Data` folder next to it. |
 
-Cần Windows 10 (1809) trở lên, 64-bit. Không cần cài thêm gì.
+Needs 64-bit Windows 10 (1809) or later. Nothing else has to be installed.
 
-### Windows báo "Windows protected your PC"?
+The "Source code" files on the release page are added by GitHub and do not contain the app.
 
-App chưa có chữ ký số nên Windows có thể cảnh báo khi mở lần đầu. Hãy chắc chắn bạn tải từ đúng trang này, rồi bấm **More info → Run anyway**.
-Muốn kiểm tra kỹ hơn, so mã SHA-256 hiện cạnh mỗi file ở trang tải với kết quả của lệnh `Get-FileHash <file>` trong PowerShell.
+### "Windows protected your PC"
 
-## Làm được gì
+The app is not code-signed, so Windows may show this the first time. Make sure the file came from this page, then choose **More info → Run anyway**.
+To check a download, compare the SHA-256 shown next to it with the result of `Get-FileHash <file>` in PowerShell.
 
-- **Chụp** một vùng, một cửa sổ hoặc cả trang dài phải cuộn. Phím mặc định là `PrtSc`, đổi được trong Cài đặt.
-- **Vẽ** mũi tên, khung, chữ, số bước, emoji và che mờ thông tin riêng.
-- **Kính lúp**: giữ `Space` để phóng to và xem mã màu.
-- **Ghim** ảnh lên trên các cửa sổ khác.
-- **Lấy chữ** trong ảnh, chạy ngay trên máy bạn.
-- Giao diện tiếng Việt, tiếng Anh và tiếng Trung.
+### Print Screen opens Snipping Tool instead
 
-Trong app, mở **Hướng dẫn** ở biểu tượng khay hệ thống để xem đủ tính năng và phím tắt.
+Windows 11 keeps this key for Snipping Tool by default. Do one of these:
 
-## Quyền riêng tư
+- In Windows, open **Settings → Accessibility → Keyboard** and turn off **Use the Print screen key to open screen capture**. Then exit SonarSnap from its tray icon and start it again. If nothing changes, sign out of Windows and back in.
+- Or choose another shortcut in SonarSnap under **Settings → Capture**.
 
-Ảnh của bạn không rời khỏi máy. App chỉ tự kết nối tới GitHub mỗi ngày một lần để xem có bản mới, tắt được trong **Cài đặt → Giới thiệu**. Nút Dịch mở Google Dịch trong trình duyệt với phần chữ bạn đã chọn.
+## Features
 
-## Báo lỗi và góp ý
+- **Capture** an area, a window or a long scrolling page. The shortcut is `PrtSc` unless you change it.
+- **Mark up** with arrows, boxes, text, step numbers and emoji, and pixelate private details.
+- **Magnifier**: hold `Space` to zoom in and see colour codes.
+- **Pin** images above other windows.
+- **Copy text** out of images. Recognition runs on your computer.
+- Available in English, Vietnamese and Chinese.
 
-Viết ở mục [Issues](https://github.com/manhhnit/sonarsnap/issues). Hãy ghi phiên bản app và phiên bản Windows, và che thông tin riêng trong ảnh đính kèm.
+Open **Help** from the tray icon for all features and shortcuts.
 
----
+## Privacy
 
-## English
+Your images stay on your computer. The app contacts GitHub once a day to look for a new version; you can turn this off in **Settings → About**. The Translate button opens Google Translate in your browser with the text you selected.
 
-SonarSnap takes screenshots on Windows, lets you mark them up, pins them to the screen and copies text out of them.
+## Problems and ideas
 
-**Download** the [latest release](https://github.com/manhhnit/sonarsnap/releases/latest): `setup.exe` installs for your account only, without admin rights, and can update itself; `portable.zip` runs without installing. Needs 64-bit Windows 10 (1809) or later.
-
-**"Windows protected your PC"** may appear because the app is not code-signed. Make sure the file came from this page, then choose **More info → Run anyway**. You can compare the SHA-256 shown next to each download with `Get-FileHash <file>`.
-
-- Capture an area, a window or a long scrolling page (`PrtSc` by default)
-- Arrows, boxes, text, step numbers, emoji and blurring of private details
-- Hold `Space` for a magnifier with colour codes
-- Pin images above other windows
-- Text recognition that runs on your computer
-- English, Vietnamese and Chinese
-
-**Privacy:** your images stay on your computer. The app contacts GitHub once a day to look for a new version; turn this off in **Settings → About**. The Translate button opens Google Translate in your browser with the text you selected.
-
-**Problems and ideas:** [Issues](https://github.com/manhhnit/sonarsnap/issues).
+Write in [Issues](https://github.com/manhhnit/sonarsnap/issues). Please mention your app and Windows versions, and hide private details in any screenshots.
