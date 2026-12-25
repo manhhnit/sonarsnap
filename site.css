@@ -1,9 +1,11 @@
 :root{--violet:#4a22c4;--deep:#2c1287;--cyan:#3fe0ea;--ink:#17132b;--soft:#5a5570;--tint:#e9fafc;--rule:#dcd8ea}
 *{box-sizing:border-box;min-width:0}
 html{color-scheme:light}
+:lang(zh-Hans){font-family:"Segoe UI","Microsoft YaHei UI","PingFang SC","Noto Sans CJK SC",system-ui,sans-serif}
 body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 "Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,Roboto,sans-serif;overflow-x:clip}
 img{max-width:100%;height:auto;display:block}
 h1,h2{font-family:"Segoe UI Variable Display","Segoe UI",system-ui,-apple-system,Roboto,sans-serif;font-weight:700;line-height:1.1;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1:lang(zh-Hans),h2:lang(zh-Hans){font-family:"Segoe UI","Microsoft YaHei UI","PingFang SC","Noto Sans CJK SC",system-ui,sans-serif;letter-spacing:0}
 h1{font-size:clamp(36px,5.4vw,60px)}
 h2{font-size:clamp(27px,3.2vw,38px)}
 a{color:inherit;text-underline-offset:4px}
