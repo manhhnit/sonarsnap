@@ -1,6 +1,7 @@
 <p align="center"><img src="SonarSnap.png" width="128" alt="SonarSnap"></p>
 <h1 align="center">SonarSnap</h1>
 <p align="center">Take screenshots on Windows, mark them up, pin them to the screen and copy text out of them.</p>
+<p align="center"><a href="https://sonarsnap.com"><b>sonarsnap.com</b></a></p>
 
 ## Download
 
