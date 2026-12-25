@@ -52,6 +52,23 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
   }
 }
 
+// The video does the same, unless the visitor has stopped it. With animations turned off it waits for its play button.
+const film = document.querySelector('.film video');
+if (film && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  let inSight = false, stopped = false;
+  film.addEventListener('pause', () => { if (inSight && !film.seeking) stopped = true; });
+  film.addEventListener('play', () => { stopped = false; });
+  new IntersectionObserver(([{ intersectionRatio: seen }]) => {
+    if (seen >= 0.5) {
+      inSight = true;
+      if (!stopped) film.play().catch(() => {}); // some browsers save power and wait for a click
+    } else if (seen < 0.2) {
+      inSight = false;
+      film.pause();
+    }
+  }, { threshold: [0, 0.2, 0.5] }).observe(film);
+}
+
 /** Puts a drawing at its start, where it waits. */
 function rewind(scene) {
   scene.classList.remove('play', 'done');
