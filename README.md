@@ -37,13 +37,14 @@ If you chose `PrtSc` and Snipping Tool opens: Windows 11 keeps this key for itse
 - **Magnifier**: hold `Space` to zoom in and see colour codes.
 - **Pin** images above other windows.
 - **Copy text** out of images. Recognition runs on your computer.
+- **Image history**, if you turn it on: get back captures of the last days.
 - Available in English, Vietnamese and Chinese.
 
 Open **Help** from the tray icon for all features and shortcuts.
 
 ## Privacy
 
-Your images stay on your computer. The app contacts GitHub once a day to look for a new version; you can turn this off in **Settings → About**. The Translate button opens Google Translate in your browser with the text you selected.
+Your images stay on your computer. The image history is off until you turn it on; it is kept unencrypted in your Windows profile, deletes old images by itself and is removed when you uninstall. The app contacts GitHub once a day to look for a new version; you can turn this off in **Settings → About**. The Translate button opens Google Translate in your browser with the text you selected.
 
 ## Problems and ideas
 
