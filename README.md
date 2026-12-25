@@ -23,17 +23,18 @@ To check a download, compare the SHA-256 shown next to it with the result of `Ge
 
 ### The shortcut opens another app
 
-When another app already uses your shortcut, SonarSnap says so and uses a different one. Choose the one you like under **Settings → Capture**, or exit the other app.
+When another app already uses your shortcut, SonarSnap says so and uses `Ctrl+Alt+A` for now. Choose the one you like under **Settings → Capture**, or exit the other app.
 
-If you chose `PrtSc` and Snipping Tool opens: Windows 11 keeps this key for itself by default. Do one of these:
+If `PrtSc` opens Snipping Tool: Windows 11 keeps this key for itself by default. Press `Ctrl+Alt+A` in the meantime, and do one of these:
 
 - In Windows, open **Settings → Accessibility → Keyboard** and turn off **Use the Print screen key to open screen capture**. Then exit SonarSnap from its tray icon and start it again. If nothing changes, sign out of Windows and back in.
 - Or choose another shortcut in SonarSnap under **Settings → Capture**.
 
 ## Features
 
-- **Capture** an area, a window or a long scrolling page. The shortcut is `Ctrl+Alt+A`; you can change it.
+- **Capture** an area, a window or a long scrolling page. The shortcut is `PrtSc`; you can change it.
 - **Mark up** with arrows, boxes, text, step numbers and emoji, and pixelate private details.
+- **Record a step-by-step guide**: do a task once, and each click becomes a step with a picture and a text. Export it to Word or PDF.
 - **Magnifier**: hold `Space` to zoom in and see colour codes.
 - **Pin** images above other windows.
 - **Copy text** out of images. Recognition runs on your computer.
@@ -44,7 +45,7 @@ Open **Help** from the tray icon for all features and shortcuts.
 
 ## Privacy
 
-Your images stay on your computer. The image history is off until you turn it on; it is kept unencrypted in your Windows profile, deletes old images by itself and is removed when you uninstall. The app contacts GitHub once a day to look for a new version; you can turn this off in **Settings → About**. The Translate button opens Google Translate in your browser with the text you selected.
+Your images stay on your computer. The image history is off until you turn it on; it is kept unencrypted in your Windows profile, deletes old images by itself and is removed when you uninstall. The app contacts GitHub once a day to look for a new version; you can turn this off in **Settings → About**. While you record a guide, the app takes a picture of the window at each click; it does not record what you type. A guide is only in memory until you export it. The Translate button opens Google Translate in your browser with the text you selected.
 
 ## Problems and ideas
 
