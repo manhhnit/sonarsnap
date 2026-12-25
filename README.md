@@ -20,16 +20,18 @@ The "Source code" files on the release page are added by GitHub and do not conta
 The app is not code-signed, so Windows may show this the first time. Make sure the file came from this page, then choose **More info → Run anyway**.
 To check a download, compare the SHA-256 shown next to it with the result of `Get-FileHash <file>` in PowerShell.
 
-### Print Screen opens Snipping Tool instead
+### The shortcut opens another app
 
-Windows 11 keeps this key for Snipping Tool by default. Do one of these:
+When another app already uses your shortcut, SonarSnap says so and uses a different one. Choose the one you like under **Settings → Capture**, or exit the other app.
+
+If you chose `PrtSc` and Snipping Tool opens: Windows 11 keeps this key for itself by default. Do one of these:
 
 - In Windows, open **Settings → Accessibility → Keyboard** and turn off **Use the Print screen key to open screen capture**. Then exit SonarSnap from its tray icon and start it again. If nothing changes, sign out of Windows and back in.
 - Or choose another shortcut in SonarSnap under **Settings → Capture**.
 
 ## Features
 
-- **Capture** an area, a window or a long scrolling page. The shortcut is `PrtSc` unless you change it.
+- **Capture** an area, a window or a long scrolling page. The shortcut is `Ctrl+Alt+A`; you can change it.
 - **Mark up** with arrows, boxes, text, step numbers and emoji, and pixelate private details.
 - **Magnifier**: hold `Space` to zoom in and see colour codes.
 - **Pin** images above other windows.
