@@ -7,6 +7,7 @@ img{max-width:100%;height:auto;display:block}
 h1,h2{font-family:"Segoe UI Variable Display","Segoe UI",system-ui,-apple-system,Roboto,sans-serif;font-weight:700;line-height:1.1;letter-spacing:-.02em;margin:0;text-wrap:balance}
 h1:lang(zh-Hans),h2:lang(zh-Hans){font-family:"Segoe UI","Microsoft YaHei UI","PingFang SC","Noto Sans CJK SC",system-ui,sans-serif;letter-spacing:0}
 h1{font-size:clamp(36px,5.4vw,60px)}
+h1 span{display:block;font-size:clamp(17px,1.8vw,20px);font-weight:600;letter-spacing:0;line-height:1.4;color:#a9f1f6;margin-bottom:14px}
 h2{font-size:clamp(27px,3.2vw,38px)}
 a{color:inherit;text-underline-offset:4px}
 a:focus-visible,summary:focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:6px}
