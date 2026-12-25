@@ -22,3 +22,36 @@ document.addEventListener('keydown', e => {
   menu.open = false;
   menu.querySelector('summary').focus();
 });
+
+// The sonar rests while it is out of sight.
+const sonar = document.querySelector('.sonar');
+new IntersectionObserver(([seen]) => sonar.classList.toggle('still', !seen.isIntersecting)).observe(sonar);
+
+// Each drawing plays once, when most of it is in sight. Without this, or with animations turned off, it shows its final state.
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const scenes = new IntersectionObserver(entries => {
+    for (const { isIntersecting, target } of entries) {
+      if (!isIntersecting) continue;
+      scenes.unobserve(target);
+      play(target);
+    }
+  }, { threshold: 0.6 });
+  for (const scene of document.querySelectorAll('.scene')) {
+    scene.classList.add('play', 'wait'); // stands at the start
+    const replay = scene.querySelector('button');
+    replay.hidden = false;
+    replay.addEventListener('click', () => {
+      scene.classList.remove('play', 'done');
+      scene.getBoundingClientRect(); // so that the animations start again
+      scene.classList.add('play');
+      play(scene);
+    });
+    scenes.observe(scene);
+  }
+}
+
+function play(scene) {
+  scene.classList.remove('wait');
+  Promise.allSettled(scene.getAnimations({ subtree: true }).filter(a => a instanceof CSSAnimation).map(a => a.finished))
+    .then(() => scene.classList.add('done'));
+}
