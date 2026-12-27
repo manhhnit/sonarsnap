@@ -35,7 +35,8 @@ If `PrtSc` opens Snipping Tool: Windows 11 keeps this key for itself by default.
 ## Features
 
 - **Capture** an area, a window or a long scrolling page. The shortcut is `PrtSc`; you can change it.
-- **Mark up** with arrows, boxes, text, step numbers and emoji, and pixelate private details.
+- **Mark up** with arrows, boxes, text, step numbers and emoji, and pixelate private details. SonarSnap can find emails, phone numbers and card numbers for you; check the image before you share it, as it can miss some.
+- **Straighten** a crooked image with a ruler or automatically, and crop, turn or flip it.
 - **Record a step-by-step guide**: do a task once, and each click becomes a step with a picture and a text. Export it to Word or PDF.
 - **Magnifier**: hold `Space` to zoom in and see colour codes.
 - **Pin** images above other windows.
@@ -47,7 +48,7 @@ Open **Help** from the tray icon for all features and shortcuts.
 
 ## Privacy
 
-Your images stay on your computer. The image history is off until you turn it on; it is kept unencrypted in your Windows profile, deletes old images by itself and is removed when you uninstall. The app contacts GitHub once a day to look for a new version; you can turn this off in **Settings → About**. While you record a guide, the app takes a picture of the window at each click; it does not record what you type. A guide is only in memory until you export it. The Translate button opens Google Translate in your browser with the text you selected.
+Your images stay on your computer. The image history is off until you turn it on; it is kept unencrypted in your Windows profile, deletes old images by itself and is removed when you uninstall. The app contacts GitHub once a day to look for a new version; you can turn this off in **Settings → About**. While you record a guide, the app takes a picture of the window at each click; it does not record what you type. A guide is only in memory until you export it. Emails, phone numbers and card numbers to hide are looked for on your computer. The Translate button opens Google Translate in your browser with the text you selected.
 
 ## Problems and ideas
 
