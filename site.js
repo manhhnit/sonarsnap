@@ -52,9 +52,8 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
   }
 }
 
-// The video does the same, unless the visitor has stopped it. With animations turned off it waits for its play button.
-const film = document.querySelector('.film video');
-if (film && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+// The videos do the same, unless the visitor has stopped them. With animations turned off they wait for their play button.
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) for (const film of document.querySelectorAll('.spot video')) {
   let inSight = false, stopped = false;
   film.addEventListener('pause', () => { if (inSight && !film.seeking) stopped = true; });
   film.addEventListener('play', () => { stopped = false; });
