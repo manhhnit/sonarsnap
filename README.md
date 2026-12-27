@@ -48,7 +48,7 @@ Open **Help** from the tray icon for all features and shortcuts.
 
 ## Privacy
 
-Your images stay on your computer. The image history is off until you turn it on; it is kept unencrypted in your Windows profile, deletes old images by itself and is removed when you uninstall. The app contacts GitHub once a day to look for a new version; you can turn this off in **Settings → About**. While you record a guide, the app takes a picture of the window at each click; it does not record what you type. A guide is only in memory until you export it. Emails, phone numbers and card numbers to hide are looked for on your computer. The Translate button opens Google Translate in your browser with the text you selected.
+Your images stay on your computer. The image history is off until you turn it on; it is kept unencrypted in your Windows profile, deletes old images by itself and is removed when you uninstall. The app contacts GitHub once a day to look for a new version; you can turn this off in **Settings → About**. If you allow it, the app sends a short report when it runs into a problem or is slow, without images, file names or content of yours; you can change this in **Settings → General**. While you record a guide, the app takes a picture of the window at each click; it does not record what you type. A guide is only in memory until you export it. Emails, phone numbers and card numbers to hide are looked for on your computer. The Translate button opens Google Translate in your browser with the text you selected.
 
 ## Problems and ideas
 
