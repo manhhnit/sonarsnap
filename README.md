@@ -45,7 +45,7 @@ If `PrtSc` opens Snipping Tool: Windows 11 keeps this key for itself by default.
 - **Image history**, if you turn it on: get back captures of the last days.
 - Available in English, Vietnamese and Chinese.
 
-Open **Help** from the tray icon for all features and shortcuts.
+The [step-by-step guide](https://sonarsnap.com/guide/) shows how to do each of these. In the app, open **Help** from the tray icon for all features and shortcuts.
 
 ## Privacy
 
