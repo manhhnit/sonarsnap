@@ -140,6 +140,22 @@ details p{margin:0 0 18px;color:var(--soft);max-width:62ch}
 .text li+li{margin-top:14px}
 .text li a{color:var(--violet);overflow-wrap:anywhere}
 .text kbd{margin:0;padding:4px 7px;border-color:#b9b3d0}
+
+/* The guide: numbered steps, each topic with its own address. */
+.learn section{scroll-margin-top:12px}
+.learn .contents{columns:2;column-gap:44px;max-width:none}
+.learn .contents li{break-inside:avoid;margin:0}
+.contents a{display:block;padding-block:8px;font-weight:600}
+.learn ol{list-style:none;counter-reset:n;margin:0;padding:0;max-width:66ch}
+.learn ol li{counter-increment:n;display:block;position:relative;padding-left:46px;min-height:32px}
+.learn ol li::before{content:counter(n);position:absolute;left:0;top:-1px;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#e81e3c;color:#fff;font-weight:700;font-size:15px}
+.combo{white-space:nowrap}
+.learn .note{margin:20px 0 0;padding-top:16px;border-top:1px solid var(--rule);color:var(--soft);font-size:16px;max-width:66ch}
+.learn figure{margin:32px 0 0;max-width:720px}
+.learn .scene{margin-bottom:28px}
+.learn video{display:block;width:100%;height:auto;border-radius:12px;background:var(--deep)}
+.learn .keys{grid-template-columns:minmax(0,1fr);margin:0;max-width:66ch}
+.learn .keys div{border-color:var(--rule)}
 footer{background:var(--deep);color:#fff;padding-block:44px;display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}
 footer p{display:flex;flex-wrap:wrap;gap:6px 26px;margin:0}
 footer p a{padding-block:10px}
@@ -147,3 +163,4 @@ footer p a{padding-block:10px}
 @media(max-width:860px){.guide ol{grid-template-columns:minmax(0,1fr);gap:28px}.guide li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:0 16px;text-align:left}.guide li::before{grid-row:1/3;margin:0}.guide li p{text-wrap:wrap}}
 @media(max-width:520px){.features{grid-template-columns:minmax(0,1fr);gap:24px}.keys div{grid-template-columns:minmax(0,1fr);gap:6px}}
 @media(prefers-reduced-motion:reduce){.wave,.sweep{animation:none;opacity:0}.dish b{animation:none;opacity:.35}}
+@media(max-width:620px){.learn .contents{columns:1}}
