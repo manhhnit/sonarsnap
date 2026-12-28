@@ -22,9 +22,8 @@ document.addEventListener('keydown', e => {
   menu.querySelector('summary').focus();
 });
 
-// The sonar rests while it is out of sight.
-const sonar = document.querySelector('.sonar');
-if (sonar) new IntersectionObserver(([seen]) => sonar.classList.toggle('still', !seen.isIntersecting)).observe(sonar);
+// The sonar, at the top and at the bottom, rests while it is out of sight.
+for (const sonar of document.querySelectorAll('.sonar')) new IntersectionObserver(([seen]) => sonar.classList.toggle('still', !seen.isIntersecting)).observe(sonar);
 
 // A drawing runs while it is in sight and rests while it is not. Back in sight, it goes on where it was, or starts again if it had ended.
 // Without this, or with animations turned off, it shows its final state.

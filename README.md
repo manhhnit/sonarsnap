@@ -37,8 +37,8 @@ If `PrtSc` opens Snipping Tool: Windows 11 keeps this key for itself by default.
 - **Capture** an area, a window or a long scrolling page. The shortcut is `PrtSc`; you can change it.
 - **Mark up** with arrows, boxes, text, step numbers and emoji, and pixelate private details. SonarSnap can find emails, phone numbers and card numbers for you; check the image before you share it, as it can miss some.
 - **Straighten** a crooked image with a ruler or automatically, and crop, turn or flip it.
-- **Record a step-by-step guide**: do a task once, and each click becomes a step with a picture and a text. Export it to Word or PDF.
-- **Record your screen as a video** along with the guide: cut out the part you need, mark moments and save it as MP4. No sound.
+- **Record a step-by-step guide**: do a task once, and each click becomes a step with a picture and a text. Draw on the pictures, save it to go on later, and export it to Word or PDF.
+- **Record your screen as a video** , with or without a guide: cut out the part you need, crop it, draw on it or pixelate parts of it, and save it as MP4. No sound.
 - **Magnifier**: hold `Space` to zoom in and see colour codes.
 - **Pin** images above other windows.
 - **Copy text** out of images. Recognition runs on your computer and reads English and Vietnamese for now.
@@ -49,7 +49,7 @@ The [step-by-step guide](https://sonarsnap.com/guide/) shows how to do each of t
 
 ## Privacy
 
-Your images stay on your computer. The image history is off until you turn it on; it is kept unencrypted in your Windows profile, deletes old images by itself and is removed when you uninstall. The app contacts GitHub once a day to look for a new version; you can turn this off in **Settings → About**. If you allow it, the app sends a short report when it runs into a problem or is slow, without images, file names or content of yours; you can change this in **Settings → General**. While you record a guide, the app takes a picture of the window at each click; it does not record what you type. A guide is only in memory until you export it. A video of the screen is recorded only if you turn it on; until you save it, it lies unencrypted in your Windows profile, and it is deleted when you close its window. Emails, phone numbers and card numbers to hide are looked for on your computer. The Translate button opens Google Translate in your browser with the text you selected.
+Your images stay on your computer. The image history is off until you turn it on; it is kept unencrypted in your Windows profile, deletes old images by itself and is removed when you uninstall. The app contacts GitHub once a day to look for a new version; you can turn this off in **Settings → About**. If you allow it, the app sends a short report when it runs into a problem or is slow, without images, file names or content of yours; you can change this in **Settings → General**. While you record a guide, the app takes a picture of the window at each click; it does not record what you type. A guide is only in memory until you save or export it. A guide you save keeps the original pictures and video, unencrypted, so anyone who opens that file can see what you hid; share an exported file instead. A video of the screen is recorded only if you turn it on; until you save it, it lies unencrypted in your Windows profile, and it is deleted when you close its window. Emails, phone numbers and card numbers to hide are looked for on your computer. The Translate button opens Google Translate in your browser with the text you selected.
 
 ## Problems and ideas
 
