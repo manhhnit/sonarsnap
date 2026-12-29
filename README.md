@@ -41,7 +41,7 @@ If `PrtSc` opens Snipping Tool: Windows 11 keeps this key for itself by default.
 - **Record your screen as a video** , with or without a guide: cut out the part you need, crop it, draw on it or pixelate parts of it, and save it as MP4. No sound.
 - **Magnifier**: hold `Space` to zoom in and see colour codes.
 - **Pin** images above other windows.
-- **Copy text** out of images. Recognition runs on your computer and reads English and Vietnamese for now.
+- **Copy text** out of images. Recognition runs on your computer and reads English, Vietnamese and Simplified Chinese.
 - **Image history**, if you turn it on: get back captures of the last days.
 - Available in English, Vietnamese and Chinese.
 

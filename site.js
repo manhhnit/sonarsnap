@@ -9,7 +9,7 @@ fetch('https://api.github.com/repos/manhhnit/sonarsnap/releases/latest')
     const version = document.getElementById('version');
     if (!version) return; // only the main page shows it
     version.textContent = version.dataset.text.replace('#', release.tag_name.replace('v', ''));
-    if (release.html_url.startsWith('https://github.com/manhhnit/sonarsnap/')) version.href = release.html_url;
+    version.hidden = false;
   })
   .catch(() => {});
 
