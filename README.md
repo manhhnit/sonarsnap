@@ -38,7 +38,7 @@ If `PrtSc` opens Snipping Tool: Windows 11 keeps this key for itself by default.
 - **Mark up** with arrows, boxes, text, step numbers and emoji, and pixelate private details. SonarSnap can find emails, phone numbers and card numbers for you; check the image before you share it, as it can miss some.
 - **Straighten** a crooked image with a ruler or automatically, and crop, turn or flip it.
 - **Record a step-by-step guide**: do a task once, and each click becomes a step with a picture and a text. Draw on the pictures, save it to go on later, and export it to Word or PDF.
-- **Record your screen as a video** , with or without a guide: cut out the part you need, crop it, draw on it or pixelate parts of it, and save it as MP4. Record the computer's sound, your microphone, or both.
+- **Record your screen as a video**, an area, a window or the whole screen, with or without a guide: cut out the part you need, crop it, draw on it or pixelate parts of it, and save it as MP4 or GIF. Record the computer's sound, your microphone, or both.
 - **Magnifier**: hold `Space` to zoom in and see colour codes.
 - **Pin** images above other windows.
 - **Copy text** out of images. Recognition runs on your computer and reads English, Vietnamese and Simplified Chinese.
