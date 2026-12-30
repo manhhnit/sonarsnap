@@ -146,14 +146,30 @@ details p{margin:0 0 18px;color:var(--soft);max-width:62ch}
 /* The guide: numbered steps, each topic with its own address. */
 .learn section{scroll-margin-top:12px}
 .learn h2:has(svg){display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start}
-.learn h2 svg{width:44px;height:44px;margin-top:-6px;padding:9px;border-radius:12px;background:var(--tint);fill:none;stroke:var(--violet);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.learn h2 svg{color:var(--violet);width:44px;height:44px;margin-top:-6px;padding:9px;border-radius:12px;background:var(--tint);fill:none;stroke:var(--violet);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .learn .contents{columns:2;column-gap:44px;max-width:none}
 .learn .contents li{break-inside:avoid;margin:0}
-.contents a{display:block;padding-block:8px;font-weight:600}
+.contents a{display:grid;grid-template-columns:24px minmax(0,1fr);gap:12px;align-items:start;padding-block:8px;font-weight:600}
+.contents svg,.tool svg{fill:none;stroke:var(--violet);color:var(--violet);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.contents svg{width:24px;height:24px;margin-top:2px}
+/* A button of the app, named in a step. */
+.tool{display:inline-grid;place-items:center;width:30px;height:30px;margin:-4px 2px -4px 6px;vertical-align:middle;border-radius:7px;background:var(--tint)}
+.tool svg{width:20px;height:20px}
+.learn .keys dd{position:relative;min-height:30px;display:flow-root}
+.learn .keys:has(.tool) dd{padding-left:42px}
+.learn .keys .tool{position:absolute;left:0;inset-block:0;margin:auto 0}
+.learn .keys .combo{white-space:normal}
+.learn .keys.tools{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 44px;margin-top:20px}
+.learn .keys.tools div{grid-template-columns:40px minmax(0,1fr);gap:12px;padding-block:10px}
 .learn ol{list-style:none;counter-reset:n;margin:0;padding:0;max-width:66ch}
 .learn ol li{counter-increment:n;display:block;position:relative;padding-left:46px;min-height:32px}
 .learn ol li::before{content:counter(n);position:absolute;left:0;top:-1px;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#e81e3c;color:#fff;font-weight:700;font-size:15px}
 .combo{white-space:nowrap}
+.learn h3{font-size:19px;line-height:1.35;margin:0 0 6px;max-width:58ch}
+.questions p{margin:0;max-width:66ch;color:var(--soft)}
+.questions p+h3{margin-top:30px}
+.learn .keys .combo{display:inline-block}
+.learn .keys+h3{margin-top:36px}
 .learn .note{margin:20px 0 0;padding-top:16px;border-top:1px solid var(--rule);color:var(--soft);font-size:16px;max-width:66ch}
 .learn figure{margin:32px 0 0;max-width:720px}
 .learn .scene{margin-bottom:28px}
@@ -189,7 +205,9 @@ footer{position:relative;isolation:isolate;overflow:hidden;color:#fff;padding-bl
 @media(max-width:1100px){.features{grid-template-columns:repeat(2,minmax(0,1fr))}.features div:first-child{grid-column:1/-1;display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:16px}.features div:first-child svg{grid-row:1/3;margin:0}}
 @media(max-width:520px){.features{gap:26px 20px;margin-top:28px}.features dt{font-size:19px}.features dd{font-size:16px;line-height:1.5}.keys div{grid-template-columns:minmax(0,1fr);gap:6px}}
 @media(prefers-reduced-motion:reduce){.wave,.sweep{animation:none;opacity:0}.dish b{animation:none;opacity:.35}}
-@media(max-width:620px){.learn .contents{columns:1}}
+/* The title stands above its steps: the icon in one line with the numbers, the title with the texts. */
+@media(max-width:860px){.learn section{row-gap:22px}.learn h2:has(svg){grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:center}.learn h2 svg{width:40px;height:40px;margin:0;padding:8px}.learn ol li{padding-left:52px}.learn ol li::before{left:5px}}
+@media(max-width:620px){.learn .contents{columns:1}.learn .keys.tools{gap:0 16px}.learn .keys.tools div{grid-template-columns:32px minmax(0,1fr);gap:8px}.learn .keys.tools:has(.tool) dd{padding-left:38px}}
 /* On a phone the features take turns: a wide one on a colour, then two small ones whose pictures change sides. */
 @media(max-width:600px){
 .stories article:nth-of-type(n){margin-top:40px}
