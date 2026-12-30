@@ -46,7 +46,6 @@ nav a{min-height:44px;display:inline-flex;align-items:center}
 .language div a:hover{background:var(--tint)}
 .language [aria-current]{font-weight:700;color:var(--violet)}
 .intro{text-align:center;max-width:800px;margin:clamp(28px,5vw,60px) auto 0}
-.also{margin:14px 0 0;font-size:clamp(22px,2.7vw,32px);font-weight:600;line-height:1.25;color:#a9f1f6;text-wrap:balance}
 .lead{font-size:clamp(18px,1.9vw,21px);margin:20px auto 28px;max-width:38em;text-wrap:balance}
 .get{display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center;justify-content:center;margin:0}
 .get a:not(.button){padding-block:10px}
@@ -228,4 +227,44 @@ footer{position:relative;isolation:isolate;overflow:hidden;color:#fff;padding-bl
 .stories article:not(:nth-of-type(3n+1)) .note{grid-area:3/1/4/3;font-size:15px}
 .stories .scene>svg{border-radius:12px}
 .stories .scene button{display:none}
+}
+
+/* The top of the home page: words and picture side by side, and on narrow screens the picture right below the button. */
+header:not(.plain){padding-bottom:clamp(36px,5vw,64px)}
+header>.sonar{inset:0}
+.hero{margin-top:clamp(20px,4vw,44px);text-align:center}
+.hero .intro{margin:0 auto;max-width:640px}
+.hero h1{line-height:1.2}
+.hero h1:lang(zh-Hans){line-height:1.25}
+.hero h1 span{margin-bottom:18px}
+.also{margin:16px 0 0;font-size:clamp(19px,2.1vw,25px);font-weight:500;line-height:1.25;color:#a9f1f6;text-wrap:balance}
+.hero .lead{margin:18px auto 28px;line-height:1.6}
+.hero figure{margin:32px auto 0;max-width:720px}
+.hero figure img{width:100%;border-radius:9px;box-shadow:0 0 0 1px #ffffff2e,0 28px 60px -16px #14083fd0}
+.hero .small{margin:28px 0 0;line-height:1.7}
+.hero .promises{margin:20px 0 0;gap:6px 32px}
+@media(max-width:600px){
+  .hero h1 span{font-size:15px;margin-bottom:10px}
+  .also{margin-top:10px}
+  .hero .lead{font-size:17px;margin:12px auto 20px;line-height:1.5}
+  .hero .get{gap:4px 26px}
+  .hero figure{margin-top:16px;max-width:440px}
+  .hero .promises{display:grid;width:max-content;margin-inline:auto;text-align:left}
+}
+/* Up to 1299px the picture is the square one (see site.py): the wide one would be much lower than the words. */
+@media(min-width:960px){
+  .hero{display:grid;grid-template:auto auto/minmax(0,1fr) minmax(0,42%);column-gap:clamp(36px,4.4vw,56px);text-align:left}
+  .hero .intro{text-align:left;margin:0;max-width:none;align-self:end}
+  .hero h1{font-size:clamp(38px,4.6vw,60px)}
+  .hero .lead{margin-inline:0}
+  .hero .get{justify-content:flex-start}
+  .hero figure{grid-area:1/2/3/3;margin:0;max-width:none;align-self:center}
+  .hero .small{margin-top:20px;align-self:start}
+  .hero .promises{grid-column:1/-1;gap:8px 56px;margin-top:48px;padding-top:24px;border-top:1px solid #ffffff2e}
+  header>.sonar .dish{left:74%;top:50%}
+  header>.sonar .dish b{display:none}
+}
+@media(min-width:1300px){
+  .hero{grid-template-columns:minmax(0,40fr) minmax(0,60fr);column-gap:40px}
+  .hero h1{font-size:48px}
 }
