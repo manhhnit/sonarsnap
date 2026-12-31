@@ -32,6 +32,11 @@ header{position:relative;isolation:isolate;color:#fff}
 @keyframes sweep{to{transform:rotate(1turn)}}
 @keyframes blip{0%{opacity:0;transform:scale(.8)}2%{opacity:1;transform:none}9%{opacity:.8}24%,to{opacity:0}}
 @media(max-width:1000px){.dish b{display:none}.dish{top:55%}}
+/* Around New Year only, see new-year.js. */
+.new-year{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.wish:not([hidden]){display:inline-flex;align-items:center;gap:9px;margin:0 0 18px;padding:5px 16px 6px;border:1px solid #ffd98a80;border-radius:99px;background:#ffd98a1f;color:#ffe9bd;font-size:16px;font-weight:600;line-height:1.5}
+.wish svg{flex:none;width:15px;height:15px;fill:#ffd98a}
+@media(max-width:600px){.wish{font-size:15px;margin-bottom:14px}}
 nav{display:flex;justify-content:space-between;align-items:center;padding-block:20px}
 nav a{min-height:44px;display:inline-flex;align-items:center}
 .brand{gap:10px;font-weight:700;font-size:20px;text-decoration:none}
